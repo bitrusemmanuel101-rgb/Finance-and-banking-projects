@@ -23,7 +23,7 @@ The projects demonstrate how statistical methods can support evidence-based risk
 
 **Techniques:** Hypothesis testing, Chi-Square tests, Mann-Whitney U tests, p-values, statistical significance and effect sizes.
 
-[View Project 2](x)
+[View Project 2](https://github.com/bitrusemmanuel101-rgb/hypothesis-testing-AI-gorvernance-and-fair-lending-audit.git)
 
 ## Project 3: A/B Testing
 **Title:** Evaluating Scam Warning Prompts vs. Transfer Friction
