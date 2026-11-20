@@ -14,7 +14,7 @@ The projects demonstrate how statistical methods can support evidence-based risk
 
 **Techniques:** Bootstrapping, sampling, skewed loss distributions, standard error and confidence intervals.
 
-[View Project 1](x)
+[View Project 1](https://github.com/bitrusemmanuel101-rgb/Estimating-digital-banking-ai-fraud-exposure.git)
 
 ## Project 2: Hypothesis Testing
 **Title:** Auditing Algorithmic Fairness and Credit Default Risk Across Groups
