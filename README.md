@@ -32,7 +32,7 @@ The projects demonstrate how statistical methods can support evidence-based risk
 
 **Techniques:** Experimental design, power analysis, two-proportion z-tests, confidence intervals, guardrail metrics and net ROI estimation.
 
-[View Project 3](x)
+[View Project 3](https://github.com/bitrusemmanuel101-rgb/evaluating-scam-prompt-vs-checkout-friction-ab-test.git)
 
 ## Tools and Technologies
 - Python
