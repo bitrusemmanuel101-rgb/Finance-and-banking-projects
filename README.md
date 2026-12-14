@@ -14,7 +14,7 @@ The projects demonstrate how statistical methods and predictive models can suppo
 
 **Techniques:** Exploratory Data Analysis (EDA), Descriptive Statistics, Data Visualisation, Hypothesis Testing, ANOVA, Regression Analysis, Feature Engineering, Logistic Regression, Random Forest Classification, Threshold Optimisation, Model Evaluation (Precision, Recall, False Positive Rate)
 
-[View Project](https://github.com/bitrusemmanuel101-rgb/evaluating-scam-prompt-vs-checkout-friction-ab-test.git)
+[View Project](https://github.com/bitrusemmanuel101-rgb/Transactional_Fraud_Detection_and_Predictive_analysis.git)
 
 ## Confidence Intervals
 **Title:** Estimating Digital Banking Fraud Exposure
