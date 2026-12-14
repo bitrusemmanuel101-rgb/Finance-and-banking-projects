@@ -14,7 +14,7 @@ The projects demonstrate how statistical methods and predictive models can suppo
 
 **Techniques:** Exploratory Data Analysis (EDA), Descriptive Statistics, Data Visualisation, Hypothesis Testing, ANOVA, Regression Analysis, Feature Engineering, Logistic Regression, Random Forest Classification, Threshold Optimisation, Model Evaluation (Precision, Recall, False Positive Rate)
 
-[View Project 3](https://github.com/bitrusemmanuel101-rgb/evaluating-scam-prompt-vs-checkout-friction-ab-test.git)
+[View Project](https://github.com/bitrusemmanuel101-rgb/evaluating-scam-prompt-vs-checkout-friction-ab-test.git)
 
 ## Confidence Intervals
 **Title:** Estimating Digital Banking Fraud Exposure
@@ -23,7 +23,7 @@ The projects demonstrate how statistical methods and predictive models can suppo
 
 **Techniques:** Bootstrapping, sampling, skewed loss distributions, standard error and confidence intervals.
 
-[View Project 1](https://github.com/bitrusemmanuel101-rgb/Estimating-digital-banking-ai-fraud-exposure.git)
+[View Project](https://github.com/bitrusemmanuel101-rgb/Estimating-digital-banking-ai-fraud-exposure.git)
 
 ## Hypothesis Testing
 **Title:** Auditing Algorithmic Fairness and Credit Default Risk Across Groups
@@ -32,7 +32,7 @@ The projects demonstrate how statistical methods and predictive models can suppo
 
 **Techniques:** Hypothesis testing, Chi-Square tests, Mann-Whitney U tests, p-values, statistical significance and effect sizes.
 
-[View Project 2](https://github.com/bitrusemmanuel101-rgb/hypothesis-testing-AI-gorvernance-and-fair-lending-audit.git)
+[View Project](https://github.com/bitrusemmanuel101-rgb/hypothesis-testing-AI-gorvernance-and-fair-lending-audit.git)
 
 ## A/B Testing
 **Title:** Evaluating Scam Warning Prompts vs. Transfer Friction
@@ -41,7 +41,7 @@ The projects demonstrate how statistical methods and predictive models can suppo
 
 **Techniques:** Experimental design, power analysis, two-proportion z-tests, confidence intervals, guardrail metrics and net ROI estimation.
 
-[View Project 3](https://github.com/bitrusemmanuel101-rgb/evaluating-scam-prompt-vs-checkout-friction-ab-test.git)
+[View Project](https://github.com/bitrusemmanuel101-rgb/evaluating-scam-prompt-vs-checkout-friction-ab-test.git)
 
 ## Tools and Technologies
 - Python
