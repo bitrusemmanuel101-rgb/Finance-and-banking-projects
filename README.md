@@ -7,6 +7,15 @@ Our central research theme is digital banking fraud exposure, algorithmic fairne
 
 The projects demonstrate how statistical methods and predictive models can support evidence-based risk management, regulatory compliance, and product decisions in modern financial services.
 
+## Logistic Regression Classifier vs Random forest Classifier vs XGBoost
+**Title:** AML Intelligence System
+
+**Objective:** build an end-to-end AML transaction monitoring system designed to improve the detection of potentially suspicious activity and support stronger regulatory compliance
+**Techniques:** Exploratory Data Analysis (EDA), Descriptive Statistics, Data Visualisation, Feature Engineering, Logistic Regression Classification, Random Forest Classification, XGBoost Classification, Model Evaluation (Precision, Recall, F1 score, Confusion Matrix)
+
+[View Project](https://github.com/bitrusemmanuel101-rgb/AML_Intelligence_System.git)
+
+
 ## Logistic Regression Classifier vs Random forest Classifier
 **Title:** Real-Time Payment Fraud Detection and Prediction
 
